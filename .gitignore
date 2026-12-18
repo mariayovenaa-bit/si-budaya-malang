@@ -1,0 +1,15 @@
+
+# File sementara Python
+__pycache__/
+*.py[cod]
+
+# Hasil pengujian coverage
+.coverage
+htmlcov/
+
+# Virtual environment
+venv/
+.venv/
+
+# File editor
+.vscode/
