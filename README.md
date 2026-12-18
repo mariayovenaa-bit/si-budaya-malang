@@ -1,0 +1,1 @@
+![CI Pipeline Status](https://github.com/mariayovenaa-bit/si-budaya-malang/actions/workflows/ci.yml/badge.svg)
