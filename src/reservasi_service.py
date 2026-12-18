@@ -26,7 +26,7 @@ class ReservasiService:
         sisa_terbaru = self.repository.cek_sisa_kuota(id_event.strip())
 
         return {
-            "status": "GAGAL_TOTAL",
+            "status": "TERKONFIRMASI",
             "id_event": id_event.strip(),
             "jumlah_dipesan": jumlah,
             "sisa_kuota": sisa_terbaru,
